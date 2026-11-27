@@ -28,7 +28,7 @@
 
 *Who we are and the outcomes we deliver*
 
-> **365 Co** is a team of engineers, architects, and product designers building autonomous, secure, and integrated AI agents and extensions inside the Microsoft 365 ecosystem. We design Copilot extensions, agentic workflows, intelligent integrations with Microsoft Graph and SharePoint, and automation on Power Platform and Azure OpenAI. Our solutions absorb routine and multi‑task work so people can focus on strategy and decisions move faster.
+> **M365CC** is a team of engineers, architects, and product designers building autonomous, secure, and integrated AI agents and extensions inside the Microsoft 365 ecosystem. We design Copilot extensions, agentic workflows, intelligent integrations with Microsoft Graph and SharePoint, and automation on Power Platform and Azure OpenAI. Our solutions absorb routine and multi‑task work so people can focus on strategy and decisions move faster.
 >
 > **What you may expect:** a team that ships AI‑agent solutions in Microsoft 365 — Copilot extensions, plugins, automation, integrations, and intelligent workflows.
 
